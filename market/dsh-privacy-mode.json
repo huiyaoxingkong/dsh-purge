@@ -29,7 +29,7 @@
                          "source":  {
                                         "path":  "dsh-privacy-mode",
                                         "url":  "https://github.com/huiyaoxingkong/dsh-privacy-mode",
-                                        "commit":  "374620ca03f8",
+                                        "commit":  "374620ca03f8c4a0284f188356ed76a1d2e7bc25",
                                         "type":  "git"
                                     },
                          "engines":  {
